@@ -12,6 +12,12 @@ Use a stacked pull request only when the user explicitly requests one.
 
 A pull request is independent when merging its head into its base would not also make the current head of another unmerged pull request targeting that base reachable from the base.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 運用・保守 | PR を新規作成・作り直す |
+
 ## Create from the current base
 
 Resolve the pull request base branch from the user's instruction, repository guidance, or surrounding workflow.
